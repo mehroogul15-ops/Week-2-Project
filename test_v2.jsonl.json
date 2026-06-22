@@ -1,0 +1,9 @@
+{"instruction": "What is a local variable?", "input": "", "output": "A local variable is declared inside a specific function and can only be accessed or used within that function."}
+{"instruction": "What does the continue statement do?", "input": "", "output": "The continue statement stops the current iteration of a loop and jumps directly to the next cycle."}
+{"instruction": "What is a nested loop?", "input": "", "output": "A nested loop is simply a loop that runs inside the body of another loop."}
+{"instruction": "What does the return keyword do?", "input": "", "output": "The return keyword exits a function and passes a specified value back to where the function was called."}
+{"instruction": "What is a ZeroDivisionError?", "input": "", "output": "This is a built-in runtime error that occurs when a program attempts to divide a number by zero."}
+{"instruction": "What is mutable vs immutable?", "input": "", "output": "Mutable objects (like lists) can be changed after creation, while immutable objects (like tuples) cannot be altered."}
+{"instruction": "What is the purpose of the pass statement?", "input": "", "output": "The pass statement is a null operation used as a placeholder when syntax requires code, but you don't want to execute anything."}
+{"instruction": "What does the pop() method do?", "input": "", "output": "The pop() method removes and returns an item from a specified index in a list, or the last item if no index is given."}
+{"instruction": "What is a TypeError?", "input": "", "output": "A TypeError occurs when an operation or function is applied to an object of an inappropriate or mismatched data type."}

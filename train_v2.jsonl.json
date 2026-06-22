@@ -1,0 +1,36 @@
+{"instruction": "What is Python?", "input": "", "output": "Python is a highly popular, high-level programming language known for being easy to read and great for beginners."}
+{"instruction": "What is a variable?", "input": "", "output": "Think of a variable as a labeled storage box used to hold data values in memory."}
+{"instruction": "Can you explain what a string is?", "input": "", "output": "A string is just a sequence of characters wrapped in quotes, used to handle text."}
+{"instruction": "What is an integer?", "input": "", "output": "An integer is simply any whole number, either positive or negative, without decimals."}
+{"instruction": "What is a float?", "input": "", "output": "A float is a numeric data type used for numbers that contain a decimal point."}
+{"instruction": "What is a list in Python?", "input": "", "output": "A list is a collection that lets you store multiple items inside a single variable."}
+{"instruction": "What is a tuple?", "input": "", "output": "A tuple is very similar to a list, but it is ordered and immutable, meaning you cannot change it once created."}
+{"instruction": "How does a dictionary work?", "input": "", "output": "A dictionary stores data in key-value pairs, allowing you to look up values using a specific key."}
+{"instruction": "What is a set?", "input": "", "output": "A set is an unordered collection of items where every value must be completely unique."}
+{"instruction": "What is a loop?", "input": "", "output": "A loop is a control structure used to repeat a specific block of code multiple times."}
+{"instruction": "How do you define a for loop?", "input": "", "output": "A for loop is used to iterate over a sequence, like a list, string, or a range of numbers."}
+{"instruction": "What is a while loop?", "input": "", "output": "A while loop continually runs a block of code as long as its core condition remains true."}
+{"instruction": "What does an if statement do?", "input": "", "output": "An if statement lets your program make decisions and execute code based on whether a condition is met."}
+{"instruction": "What is a function?", "input": "", "output": "A function is a named, reusable block of code that only runs when you explicitly call it."}
+{"instruction": "Why is indentation important in Python?", "input": "", "output": "Unlike other languages, Python uses indentation to visually define where code blocks start and end."}
+{"instruction": "What does print() do?", "input": "", "output": "The print() function takes whatever you pass into it and displays it as output on the screen."}
+{"instruction": "What does input() do?", "input": "", "output": "The input() function pauses code execution to read whatever the user types into the terminal."}
+{"instruction": "What is a comment?", "input": "", "output": "A comment is a line of text started with a # that the Python interpreter completely ignores. It's just notes for humans."}
+{"instruction": "What is debugging?", "input": "", "output": "Debugging is the systematic process of tracking down and fixing errors or bugs in your code."}
+{"instruction": "What is a syntax error?", "input": "", "output": "This error happens when your code violates the basic grammar rules of the Python language."}
+{"instruction": "What is a runtime error?", "input": "", "output": "A runtime error occurs while the program is actively running, usually causing it to crash unexpectedly."}
+{"instruction": "What is a logical error?", "input": "", "output": "The code runs without crashing, but it produces the wrong output because the underlying math or logic is flawed."}
+{"instruction": "What is concatenation?", "input": "", "output": "Concatenation is the process of gluing or joining two separate strings together into one."}
+{"instruction": "What is a parameter?", "input": "", "output": "A parameter is the placeholder variable defined inside a function's parentheses."}
+{"instruction": "What is an argument?", "input": "", "output": "An argument is the actual, real value you pass into a function when you call it."}
+{"instruction": "What is a module?", "input": "", "output": "A module is just a separate file containing Python code that you can include in your main project."}
+{"instruction": "What is import used for?", "input": "", "output": "The import keyword lets you pull in and use code from other Python modules and libraries."}
+{"instruction": "What does len() do?", "input": "", "output": "The len() function is a quick way to count and return the number of items or characters in an object."}
+{"instruction": "What does type() do?", "input": "", "output": "If you are unsure what kind of data you are dealing with, type() returns the exact data type of that value."}
+{"instruction": "Why learn Python?", "input": "", "output": "It's incredibly easy to read, versatile, and widely used in fields like web development, data science, and AI."}
+{"instruction": "What is a boolean?", "input": "", "output": "A boolean is a simple logical data type that can only hold one of two values: True or False."}
+{"instruction": "What is an index?", "input": "", "output": "An index is the numerical position of an item inside a collection like a list. Python indexing always starts at 0."}
+{"instruction": "What does a break statement do?", "input": "", "output": "A break statement immediately stops and exits out of the loop it is currently running inside."}
+{"instruction": "What is a global variable?", "input": "", "output": "A global variable is declared outside of all functions, making it accessible from anywhere in the file."}
+{"instruction": "What does the append() method do?", "input": "", "output": "The append() method takes an item and adds it directly to the very end of an existing list."}
+{"instruction": "What is an operator?", "input": "", "output": "Operators are symbols (like +, -, *, /) used to perform operations on values and variables."}
